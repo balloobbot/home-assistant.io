@@ -1,10 +1,11 @@
 ---
-description: Instructions on how to set up Collection image in Home Assistant.
+description: Instructions on how to set up Image Collection in Home Assistant.
 ha_release: 2026.9
 ha_domain: collection_image
 ---
 
-The **Collection image** {% term integration %} creates an [image entity](/integrations/image/) based on one or more [media source folders](/integrations/media_source) selected during integration setup. From the selected folders, a single image is randomly chosen and shown in the image entity.
+The **Image Collection** {% term integration %} creates an [image entity](/integrations/image/) based on one or more [media source folders](/integrations/media_source) selected during integration setup.
+From the selected folders, a single image is randomly chosen and shown in the image entity.
 This image entity can be used to display a dynamic picture in a frontend picture card, or as a dynamic view background.
 
 {% include integrations/config_flow.md %}
