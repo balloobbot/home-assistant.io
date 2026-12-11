@@ -98,7 +98,7 @@ export const specs: SpecGroup[] = [
       },
       {
         term: "Security controls",
-        text: "IP banning with real client IPs (Home Assistant 2026.9 and later). Trusted network authentication is not available over remote access. Remote access is blocked for Home Assistant Core 2021.1.4 and older.",
+        text: "IP banning with real client IPs (Home Assistant 2026.9 and later). Trusted network authentication is not available over remote access. Remote access is blocked for Home Assistant Core 2026.12.1 and older.",
       },
       {
         term: "Custom domains",
